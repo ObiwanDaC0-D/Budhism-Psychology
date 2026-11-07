@@ -1,3 +1,11 @@
+# Mind Explorer
+
+Mind Explorer is a comprehensive self-guided learning environment for Buddhist philosophy, contemplative practice, and its thoughtful connections to modern psychology. Explore structured teachings, interactive concept maps, retrieval practice, guided study, reflection, and meditation tools. Progress and journal data are designed to remain in the browser unless exported.
+
+**At a glance:** An interactive Buddhist psychology and mindfulness learning studio featuring a wisdom library, Pali concepts, knowledge checks, meditation practices, reflection journal, and locally stored learning progress.
+
+---
+
 # Mind Explorer 4.0 — Wisdom & Insight Studio
 
 An interactive, privacy-conscious Buddhist psychology learning platform built as a static GitHub Pages app.
